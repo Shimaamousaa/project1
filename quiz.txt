@@ -1,0 +1,49 @@
+Git – Quick Quiz
+
+1. What is Version Control?
+A programming language
+A system to track and manage code changes
+An operating system
+
+
+2. What is the main difference between Centralized and Distributed VCS?
+Distributed gives each developer a full repository history
+Centralized has no server
+They are exactly the same
+
+
+3. Which command initializes a new Git repository?
+git add
+git init
+git push
+
+
+4. What does git add do?
+Uploads files to GitHub
+Creates a commit
+Moves changes to the Staging Area
+
+
+5. Which command saves changes in the Local Repository?
+git commit
+git pull
+git clone
+
+
+6. What is the difference between Push and Pull?
+Both delete files
+Push sends changes; Pull gets and integrates changes
+Both create repositories
+
+
+7. What does git clone do?
+Creates a new file
+Copies a remote repository to your machine
+Deletes the repository
+
+
+8. Which command shows commit history?
+git log
+git status
+git diff
+
