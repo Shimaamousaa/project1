@@ -108,7 +108,7 @@ if USE_SQLITE:
     }
 else:
     # Supabase PostgreSQL via Connection Pooling
-    db_host = config("DB_HOST")
+   
     
     # FIX: Resolve hostname to IPv4 to avoid IPv6 timeouts (saves ~15s)
     import socket
