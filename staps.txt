@@ -1,0 +1,7 @@
+1- create repo --> github.com 
+2- install git  --> https://git-scm.com/
+3- after changes --> git add  -> file, all changes ,,, 
+
+    1- all changes  --> git add . 
+    2- git add namefile 
+
