@@ -5,3 +5,17 @@
     1- all changes  --> git add . 
     2- git add namefile 
 
+
+
+
+1- git init 
+2- git status 
+3- git add . 
+4- git commit -m ""
+5- git push origin BRANCHNAME 
+
+
+--> git remote --> only one time  
+
+
+
